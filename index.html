@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Driftfire</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="speedDisplay">Speed: <span id="speed">0</span></div>
+<div id="versionDisplay">Version: 1.2</div>
+
+<div id="menu">
+<div id="title">DRIFTFIRE</div>
+<button id="startBtn">Start</button>
+<button id="optionsBtn">Options</button>
+</div>
+
+<div id="hud">
+<div>Time: <span id="time">0</span></div>
+<div>Score: <span id="score">0</span></div>
+<div>Health: <span id="health">❤️❤️❤️</span></div>
+</div>
+
+<div id="upgradeBarContainer">
+  <div id="upgradeBar"></div>
+</div>
+
+<div id="swarmWarning">⚠ SWARM INCOMING ⚠</div>
+
+<div id="crosshair"></div>
+
+<div id="death">
+<h1>YOU DIED</h1>
+<div id="deathStats"></div>
+</div>
+
+<div id="settings">
+<h2>Settings</h2>
+
+<label>FOV</label>
+<input id="fovSlider" type="range" min="60" max="120" value="75">
+
+<label>Sensitivity</label>
+<input id="sensSlider" type="range" min="0.0005" max="0.005" step="0.0001" value="0.002">
+
+<label>Master Volume</label>
+<input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="1">
+
+<button id="closeSettings">X</button>
+</div>
+
+
+
+<script type="module" src="./js/main.js"></script>
+
+<!-- Upgrade UI (initially hidden) -->
+<div id="upgradeUI">
+  <div class="upgradeCard" id="card1"></div>
+  <div class="upgradeCard" id="card2"></div>
+  <div class="upgradeCard" id="card3"></div>
+</div>
+
+</body>
+</html>
